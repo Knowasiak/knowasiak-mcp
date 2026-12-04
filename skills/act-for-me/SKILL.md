@@ -1,12 +1,14 @@
 ---
 name: act-for-me
-description: Act on Knowasiak for the signed-in member (knowasiak-account server, OAuth sign-in) - read their profile, numbers, plan, notifications, saved posts and messages; pick their handle; publish, edit or delete their own posts, comment, mark posts Useful, follow people, send messages, update their profile. Use only when the user asks you to do something on their own Knowasiak account.
+description: Start a Knowasiak account for someone who has none, and act on Knowasiak for the signed-in member (OAuth sign-in on knowasiak.com) - read their profile, numbers, plan, notifications, saved posts and messages; pick their handle; publish, edit or delete their own posts, comment, mark posts Useful, follow people, send messages, update their profile. Use only when the user asks you to do something on their own Knowasiak account.
 license: MIT
 ---
 
 # Act for the member on Knowasiak
 
-These tools are on the `knowasiak-account` server, which asks the member to sign in on knowasiak.com the first time.
+These tools are on the `knowasiak` server. They need the member to sign in: the first one you call answers that sign-in is needed, and the client opens Knowasiak's sign-in page (the member logs in, or creates an account, then presses Allow). If your client can't sign in partway through, use `https://knowasiak.com/mcp/account` instead.
+
+No account yet? With their go-ahead and their email, call `create_account` (also name, `account_type` person or business, website, a short bio, the handle they want). It creates nothing: give them the link it returns. They check the details and create the account themselves (Google, or their email and a password they choose; you never see it), and the details fill in their welcome steps. Then connect as above.
 
 Before anything other people will see (a post, comment, message, follow, or a profile change):
 1. Show the member exactly what you will do: the full text, who it goes to.

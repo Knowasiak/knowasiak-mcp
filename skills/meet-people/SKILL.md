@@ -6,7 +6,7 @@ license: MIT
 
 # Meet people on Knowasiak
 
-Tools are on the `knowasiak` MCP server (no sign-in; on `knowasiak-account` they are picked for the signed-in member).
+Tools are on the `knowasiak` MCP server (no sign-in; once the member has signed in, they are picked for them).
 
 - People worth following: `discover_people` (optionally `query`, `industry`, `verified`, `has_website`). With no arguments on the member server, it returns that member's own suggestions.
 - People like someone: `discover_people` with `similar_to: "<username>"`.

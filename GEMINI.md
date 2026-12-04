@@ -1,6 +1,6 @@
 # Knowasiak
 
-Knowasiak (https://knowasiak.com) is an online business community where founders and business owners learn, connect and share. The `knowasiak` MCP server reads what a signed-out visitor sees.
+Knowasiak (https://knowasiak.com) is an online business community where founders and business owners learn, connect and share. The `knowasiak` MCP server reads what a signed-out visitor sees; the member's own tools ask them to sign in on knowasiak.com first, and `create_account` starts a new account that the person finishes themselves from the link it returns.
 
 Which tool to use:
 

@@ -3,11 +3,20 @@
   "mcpServers": {
     "knowasiak": {
       "type": "streamable-http",
-      "url": "https://knowasiak.com/mcp"
-    },
-    "knowasiak-account": {
-      "type": "streamable-http",
-      "url": "https://knowasiak.com/mcp/account"
+      "url": "https://knowasiak.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "mixed",
+            "client": {
+              "mode": "dcr"
+            },
+            "baseScopes": [
+              "account"
+            ]
+          }
+        }
+      }
     }
   }
 }
