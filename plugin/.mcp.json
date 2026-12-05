@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "knowasiak": {
+      "type": "http",
+      "url": "https://knowasiak.com/mcp"
+    }
+  }
+}
+
+
+
+
+
+
+
+
