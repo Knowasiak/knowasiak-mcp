@@ -7,7 +7,7 @@
   "plugins": [
     {
       "name": "knowasiak",
-      "source": "./",
+      "source": "./plugin",
       "description": "Find businesses, suppliers and founders on Knowasiak, and act on your own Knowasiak account."
     }
   ]
